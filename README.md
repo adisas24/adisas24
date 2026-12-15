@@ -1,6 +1,6 @@
 # Hi, I'm Adisa
 
-I'm a junior software developer from Podgorica, Montenegro. I graduated in Computer Science and Information Technology (Software Systems) at the Faculty of Science and Mathematics, University of Montenegro.
+I'm a software developer from Podgorica, Montenegro. I graduated in Computer Science and Information Technology (Software Systems) at the Faculty of Science and Mathematics, University of Montenegro.
 
 I spent 2026 at EndCode, first as a frontend developer in a professional training program and then as an information system support and development associate. Most of my work is in React and TypeScript, with Node.js and MySQL on the backend.
 
